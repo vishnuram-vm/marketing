@@ -1,0 +1,19 @@
+# Marketing Skill Library
+
+A collection of Claude skills for product marketing and GTM work — messaging, sales enablement, and related deliverables.
+
+## Skills
+
+### `messaging/`
+Builds a messaging framework document: 3-5 shared messaging pillars (theme + proof point) plus a full messaging section per buyer persona (value proposition, elevator pitch, long description, key messages, and a pain point / benefit / messaging / proof point table).
+
+Includes `references/field_templates.md` — an intake checklist for the product, persona, competitive, and market inputs this skill needs before drafting.
+
+### `one-pager/`
+Builds a single-page sales/marketing one-pager for a product, feature, or persona. Checks for an existing messaging framework first and reuses it where possible; otherwise gathers inputs directly. Lets the user pick which sections to include (problem/solution statement, key benefits, differentiation, testimonial, CTA, contact details, disclaimer) rather than assuming a fixed structure, and flags gaps instead of inventing facts or proof points.
+
+## Adding a new skill
+
+1. Create a new folder at the repo root: `<skill-name>/SKILL.md`
+2. Add YAML frontmatter with `name` and `description` — the description is what triggers the skill, so make it specific about the concrete tasks and keywords that should invoke it.
+3. Add any supporting files under `<skill-name>/references/` as needed.
